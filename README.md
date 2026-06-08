@@ -1,7 +1,7 @@
-# PorkyNet 🐈‍⬛💖
+# PorkyNet
 
 PorkyNet es una página web desarrollada con Flask, HTML y CSS en Ubuntu usando VirtualBox.  
-El proyecto presenta seis vistas personalizadas inspiradas en Kiara, también conocida como Porky, integrando navegación interna, diseño visual personalizado, imágenes reales y publicación temporal mediante ngrok.
+El proyecto presenta seis vistas personalizadas inspiradas en mi gata Kiara, también conocida familiarmente como Porky, integrando navegación interna, diseño visual personalizado, imágenes reales y publicación temporal mediante ngrok.
 
 ## Objetivo del proyecto
 
