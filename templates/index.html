@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PorkyNet - Inicio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>PorkyNet</h1>
+    <p>Centro gatuno oficial de Kiara, alias Porky</p>
+</header>
+
+<nav>
+    <a href="{{ url_for('index') }}">Inicio</a>
+    <a href="{{ url_for('info') }}">Info</a>
+    <a href="{{ url_for('galeria') }}">Galería</a>
+    <a href="{{ url_for('cuidados') }}">Cuidados</a>
+    <a href="{{ url_for('juegos') }}">Juegos</a>
+    <a href="{{ url_for('contacto') }}">Contacto</a>
+</nav>
+
+<main class="contenedor">
+    <section class="panel">
+        <h2>Bienvenida a PorkyNet</h2>
+
+        <div class="badge">Centro de mando oficial de Kiara</div>
+
+        <div class="card">
+            <p>
+                PorkyNet es la plataforma oficial dedicada a <strong>Kiara</strong>,
+                también conocida como <strong>Porky</strong>, <strong>Poky</strong>,
+                <strong>Gordis</strong> y otros títulos nobiliarios que ella acepta
+                según su estado de ánimo.
+            </p>
+            <p>
+                Aquí se documentan sus rutinas, sus modos de supervisión, sus gustos
+                importantes y su presencia dominante dentro del hogar.
+            </p>
+        </div>
+
+        <div class="card">
+            <p>
+                <strong>Funciones principales de Kiara:</strong>
+            </p>
+            <ul>
+                <li>Supervisar comida, snacks y horarios.</li>
+                <li>Exigir cepillado cuando le da la gana.</li>
+                <li>Controlar pasillos, cajas, bolsas y rincones sospechosos.</li>
+                <li>Emitir maullidos de alta prioridad para dejar clara su opinión.</li>
+            </ul>
+        </div>
+
+        <div class="card interactiva">
+            <h3>¿Qué ordena Porky hoy?</h3>
+            <p id="mensaje-porky">Haz clic y recibe una instrucción oficial de la supervisora.</p>
+            <button class="boton-porky" onclick="mensajePorky()">Consultar a Kiara</button>
+        </div>
+    </section>
+</main>
+
+<script>
+function mensajePorky() {
+    const mensajes = [
+        "Porky exige churu inmediatamente.",
+        "Hoy el cepillado es obligatorio. No se negocia.",
+        "Se autoriza una sesión de mimos de duración limitada.",
+        "La supervisora ha inspeccionado la casa y aprueba las cajas.",
+        "Kiara ordena abrir paso al pasillo para una ronda táctica.",
+        "Nivel de atención requerido: alto. Recompensa sugerida: snacks.",
+        "La supervisora nocturna vigilará todo desde un lugar elevado.",
+        "Porky comunica que ella es hermosa y el sistema funciona gracias a su presencia."
+    ];
+
+    const elegido = mensajes[Math.floor(Math.random() * mensajes.length)];
+    document.getElementById("mensaje-porky").innerText = elegido;
+}
+</script>
+
+<footer>
+    <p>Proyecto Flask realizado por Melissa</p>
+</footer>
+
+</body>
+</html>

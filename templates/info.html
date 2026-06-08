@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PorkyNet - Info</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Perfil de Kiara</h1>
+    <p>Ficha oficial de la supervisora máxima de PorkyNet</p>
+</header>
+
+<nav>
+    <a href="{{ url_for('index') }}">Inicio</a>
+    <a href="{{ url_for('info') }}">Info</a>
+    <a href="{{ url_for('galeria') }}">Galería</a>
+    <a href="{{ url_for('cuidados') }}">Cuidados</a>
+    <a href="{{ url_for('juegos') }}">Juegos</a>
+    <a href="{{ url_for('contacto') }}">Contacto</a>
+</nav>
+
+<main>
+    <h2>Datos de la supervisora</h2>
+
+    <section class="perfil-layout">
+
+        <div class="perfil-foto-card">
+            <img src="{{ url_for('static', filename='img/kiara5.jpeg') }}" alt="Kiara supervisora" class="galeria-img">
+            <h3>Kiara Bastet</h3>
+            <p class="subtexto">Alias Porky, autoridad gatuna del sistema.</p>
+        </div>
+
+        <div class="perfil-info-card">
+            <h3>Identificación oficial</h3>
+            <ul>
+                <li><strong>Nombre:</strong> Kiara Bastet</li>
+                <li><strong>Apodo principal:</strong> Porky</li>
+                <li><strong>Otros nombres:</strong> Poky, Gordis, Cochina y Porkycienta</li>
+                <li><strong>Chip:</strong> 99******36*6*7* (Registro Nacional de Mascotas)</li>
+                <li><strong>Rol:</strong> Supervisora gatuna de PorkyNet</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <section class="grid-dos-columnas">
+        <div class="card">
+            <h3>Personalidad</h3>
+            <ul>
+                <li>Exige atención cuando corresponde.</li>
+                <li>Supervisa comida, agua, cajas y bolsas.</li>
+                <li>Decide cuándo acepta cariño y cuándo no.</li>
+                <li>Maúlla con convicción cuando algo es importante.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Especialidades</h3>
+            <ul>
+                <li>Inspección de pasillos.</li>
+                <li>Control de snacks.</li>
+                <li>Supervisión de tareas humanas.</li>
+                <li>Dominio absoluto del modo dormida.</li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="card interactiva">
+        <h3>Estado actual de Porky</h3>
+        <p id="estado-porky">Presiona el botón para consultar el estado oficial.</p>
+        <button class="boton-porky" onclick="estadoPorky()">Consultar estado</button>
+    </div>
+</main>
+
+<footer>
+    <p>Perfil validado por la autoridad gatuna máxima</p>
+</footer>
+
+<script>
+function estadoPorky() {
+    const estados = [
+        "Modo dormida en curso.",
+        "Modo supervisora estricta activado.",
+        "Modo snack pendiente.",
+        "Modo pasillo disponible.",
+        "Modo cariño selectivo habilitado.",
+        "Modo reina intocable: observar con respeto."
+    ];
+
+    const elegido = estados[Math.floor(Math.random() * estados.length)];
+    document.getElementById("estado-porky").innerText = elegido;
+}
+</script>
+
+</body>
+</html>

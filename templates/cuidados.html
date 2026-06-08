@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PorkyNet - Cuidados</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Cuidados de Porky</h1>
+    <p>Rutina oficial para mantener feliz a la supervisora gatuna</p>
+</header>
+
+<nav>
+    <a href="{{ url_for('index') }}">Inicio</a>
+    <a href="{{ url_for('info') }}">Info</a>
+    <a href="{{ url_for('galeria') }}">Galería</a>
+    <a href="{{ url_for('cuidados') }}">Cuidados</a>
+    <a href="{{ url_for('juegos') }}">Juegos</a>
+    <a href="{{ url_for('contacto') }}">Contacto</a>
+</nav>
+
+<main>
+    <h2>Rutina diaria de Kiara</h2>
+
+    <div class="grid-dos-columnas">
+        <div class="card">
+            <h3>Alimentación</h3>
+            <ul>
+                <li>Comida medida y ordenada durante el día.</li>
+                <li>Snacks autorizados solo cuando corresponde.</li>
+                <li>Churu bajo supervisión humana responsable.</li>
+                <li>Revisión de apetito y comportamiento.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Hidratación</h3>
+            <ul>
+                <li>Agua limpia disponible todos los días.</li>
+                <li>Fuente con filtro para motivar el consumo.</li>
+                <li>Revisar que el agua no tenga pelos ni restos.</li>
+                <li>Observar si toma más o menos agua de lo normal.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Cepillado</h3>
+            <ul>
+                <li>Cepillado cuando Porky lo solicita.</li>
+                <li>Sesiones cortas para evitar estrés.</li>
+                <li>Premio verbal obligatorio: “qué linda, sita podky”.</li>
+                <li>Si se va, se respeta. ¡Porky manda!.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Bienestar</h3>
+            <ul>
+                <li>Ambiente tranquilo y seguro.</li>
+                <li>Zonas cómodas para dormir.</li>
+                <li>Control de pasillos, cajas y lugares sospechosos.</li>
+                <li>Mucho cariño, pero bajo sus propias reglas.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="card interactiva">
+        <h3>Estado de cuidado</h3>
+        <p id="estado-cuidado">Presiona el botón para revisar el estado oficial de Porky.</p>
+        <button class="boton-porky" onclick="revisarCuidado()">Revisar cuidado</button>
+    </div>
+</main>
+
+<footer>
+    <p>Cuidar gatos también es ingeniería emocional</p>
+</footer>
+
+<script>
+function revisarCuidado() {
+    const estados = [
+        "Porky informa: el nivel de cariño es aceptable.",
+        "Porky exige revisión inmediata de snacks.",
+        "Sistema estable: comida, agua y supervisión en orden.",
+        "Advertencia: la supervisora solicita cepillado pronto.",
+        "Porky aprueba la rutina, pero exige más admiración.",
+        "Estado crítico: falta decirle que es hermosa."
+    ];
+
+    const elegido = estados[Math.floor(Math.random() * estados.length)];
+    document.getElementById("estado-cuidado").innerText = elegido;
+}
+</script>
+
+</body>
+</html>

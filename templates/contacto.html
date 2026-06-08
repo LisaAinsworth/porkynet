@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PorkyNet - Contacto</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<script>
+function traducirMaullido() {
+    const respuestas = [
+        "Tengo hambre. Resuelve eso.",
+        "Quiero upa. Ahora.",
+        "Sígueme al baño, humana.",
+        "Ese snack me interesa. Continúa.",
+        "Necesito supervisar lo que estás haciendo.",
+        "Quiero paseo de pasillo.",
+        "Cepillo. Inmediatamente.",
+        "No era eso lo que quería, inténtalo mejor."
+    ];
+
+    const elegido = respuestas[Math.floor(Math.random() * respuestas.length)];
+    document.getElementById("maullido").innerText = elegido;
+}
+</script>
+
+<body>
+
+<header>
+    <h1>Contacto Gatuno</h1>
+</header>
+
+<nav>
+    <a href="{{ url_for('index') }}">Inicio</a>
+    <a href="{{ url_for('info') }}">Info</a>
+    <a href="{{ url_for('galeria') }}">Galería</a>
+    <a href="{{ url_for('cuidados') }}">Cuidados</a>
+    <a href="{{ url_for('juegos') }}">Juegos</a>
+    <a href="{{ url_for('contacto') }}">Contacto</a>
+</nav>
+
+<main>
+    <h2>Contacto Gatuno</h2>
+
+    <section class="contacto-grid">
+        <div class="card">
+            <h3>Solicitar audiencia</h3>
+            <p>
+                Para solicitar audiencia con <strong>Porky</strong>, se recomienda
+                presentarse con respeto, voz suave y una ofrenda razonable.
+            </p>
+            <ul>
+                <li><strong>Medio preferido:</strong> maullido de respuesta.</li>
+                <li><strong>Canal secundario:</strong> mirada intensa sostenida.</li>
+                <li><strong>Canal urgente:</strong> abrir un snack frente a ella.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Protocolo de contacto</h3>
+            <ol>
+                <li>Nombrar correctamente a la supervisora: Kiara / Porky.</li>
+                <li>Ofrecer snack, paté, churu o algo aprobado por ella.</li>
+                <li>Esperar validación mediante maullido, roce o permanencia cercana.</li>
+                <li>No insistir si está en modo dormida o modo reina intocable.</li>
+            </ol>
+        </div>
+    </section>
+
+    <div class="card interactiva">
+        <h3>Traductor de maullidos</h3>
+        <p id="maullido">Presiona el botón para interpretar el mensaje oficial de Porky.</p>
+        <button class="boton-porky" onclick="traducirMaullido()">Traducir maullido</button>
+    </div>
+
+    <div class="card estado-contacto">
+        <h3>Estado del sistema</h3>
+        <p>
+            Comunicación gatuna: <strong>activa</strong><br>
+            Nivel de autoridad de Porky: <strong>máximo</strong><br>
+            Estado del equipo humano: <strong>pendiente de aprobación gatuna</strong>
+        </p>
+    </div>
+</main>

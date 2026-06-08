@@ -1,0 +1,352 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe6f2, #fff7fb);
+    color: #3a1f2b;
+}
+
+header {
+    background: linear-gradient(90deg, #ff80bf, #ffb3d9);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 5px solid #ff4da6;
+}
+
+nav {
+    background-color: #fff0f7;
+    text-align: center;
+    padding: 15px;
+    border-bottom: 2px solid #ffb3d9;
+}
+
+nav a {
+    color: #cc0066;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+nav a:hover {
+    background-color: #ffb3d9;
+    color: white;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 0 18px rgba(255, 105, 180, 0.35);
+}
+
+.card {
+    background-color: #fff5fa;
+    border-left: 6px solid #ff66b3;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 15px;
+}
+
+h1, h2 {
+    color: #cc0066;
+}
+
+ul {
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #8a3d63;
+}
+
+.hero-gato,
+.perfil-gato {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.hero-img,
+.perfil-img {
+    width: 100%;
+    max-width: 320px;
+    border-radius: 20px;
+    border: 5px solid #ff8fc7;
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.25);
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.galeria-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 4px solid #ffb6d9;
+    box-shadow: 0 6px 16px rgba(255, 105, 180, 0.22);
+}
+
+.card p {
+    text-align: center;
+    font-weight: bold;
+    color: #cc0066;
+    margin-top: 10px;
+}
+/*GALERIA GATUNA*/
+
+.galeria-seccion {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+.galeria-seccion h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 26px;
+}
+
+.foto-card {
+    background-color: #fff5fa;
+    border-radius: 24px;
+    padding: 18px;
+    border-left: 6px solid #ff66b3;
+    box-shadow: 0 8px 22px rgba(255, 105, 180, 0.22);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.foto-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(255, 105, 180, 0.35);
+}
+
+.galeria-img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 4px solid #ff9ed0;
+    background-color: #ffe6f2;
+}
+
+.foto-card p {
+    margin-top: 14px;
+    font-weight: bold;
+    color: #cc0066;
+    font-size: 17px;
+}
+
+/*Evitar que se rompa la web en pantallas chicas*/
+@media (max-width: 1000px) {
+    .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .galeria-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-img {
+        height: 260px;
+    }
+}
+
+.interactiva {
+    text-align: center;
+}
+
+.boton-porky {
+    background-color: #ff4fa3;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    padding: 12px 22px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: all 0.2s ease;
+    box-shadow: 0 6px 14px rgba(255, 79, 163, 0.25);
+}
+
+.boton-porky:hover {
+    background-color: #e63c91;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 18px rgba(255, 79, 163, 0.35);
+}
+
+.badge {
+    display: inline-block;
+    margin: 10px 0 20px 0;
+    padding: 10px 18px;
+    background-color: #ffd3e8;
+    color: #cc0066;
+    border: 3px solid #ff8fc4;
+    border-radius: 999px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/*BOTONES BONITOS*/
+.badge, .boton-porky {
+    animation: flotar 2.6s ease-in-out infinite;
+}
+
+@keyframes flotar {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-3px); }
+    100% { transform: translateY(0px); }
+}
+
+.galeria-img:hover {
+    transform: scale(1.03);
+    transition: transform 0.25s ease;
+}
+
+/*SECCIONES CON DOS COLUMNAS*/
+
+.grid-dos-columnas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.grid-dos-columnas .card {
+    margin: 0;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #cc0066;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+.interactiva {
+    text-align: center;
+}
+
+.boton-porky {
+    background-color: #ff4fa3;
+    color: white;
+    border: none;
+    border-radius: 16px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    box-shadow: 0 6px 14px rgba(255, 79, 163, 0.25);
+    transition: 0.2s ease;
+}
+
+.boton-porky:hover {
+    background-color: #d9006c;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(255, 79, 163, 0.35);
+}
+
+@media (max-width: 800px) {
+    .grid-dos-columnas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*PERFIL KIARA*/
+
+.perfil-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 24px;
+    align-items: stretch;
+    margin-bottom: 25px;
+}
+
+.perfil-foto-card,
+.perfil-info-card {
+    background-color: #fff5fa;
+    border-radius: 24px;
+    padding: 22px;
+    border-left: 6px solid #ff66b3;
+    box-shadow: 0 8px 22px rgba(255, 105, 180, 0.18);
+}
+
+.perfil-foto-card {
+    text-align: center;
+}
+
+.perfil-img {
+    width: 210px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ff8fc7;
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.28);
+}
+
+.perfil-foto-card h3 {
+    margin-bottom: 5px;
+}
+
+.subtexto {
+    color: #9b3d68;
+    font-weight: bold;
+}
+
+.perfil-info-card ul {
+    margin-top: 10px;
+}
+
+/*CONTACTO DOS COLUMNAS*/
+
+.contacto-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 25px;
+}
+
+.contacto-grid .card {
+    margin: 0;
+}
+
+.estado-contacto {
+    text-align: center;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 850px) {
+    .perfil-layout,
+    .contacto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .perfil-img {
+        width: 190px;
+        height: 190px;
+    }
+}

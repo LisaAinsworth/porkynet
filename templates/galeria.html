@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PorkyNet - Galería</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>Galería Gatuna</h1>
+    <p>Los momentos más importantes de Porky, autoridad máxima de la casa</p>
+</header>
+
+<nav>
+    <a href="{{ url_for('index') }}">Inicio</a>
+    <a href="{{ url_for('info') }}">Info</a>
+    <a href="{{ url_for('galeria') }}">Galería</a>
+    <a href="{{ url_for('cuidados') }}">Cuidados</a>
+    <a href="{{ url_for('juegos') }}">Juegos</a>
+    <a href="{{ url_for('contacto') }}">Contacto</a>
+</nav>
+
+<section class="galeria-seccion">
+    <h2>Momentos favoritos</h2>
+
+    <div class="galeria-grid">
+
+        <div class="foto-card">
+            <img src="{{ url_for('static', filename='img/kiara1.jpeg') }}" alt="Kiara modo elegante" class="galeria-img">
+            <p>Modo elegante</p>
+        </div>
+
+        <div class="foto-card">
+            <img src="{{ url_for('static', filename='img/kiara2.jpeg') }}" alt="Kiara dormida" class="galeria-img">
+            <p>Modo dormida</p>
+        </div>
+
+        <div class="foto-card">
+            <img src="{{ url_for('static', filename='img/kiara3.jpeg') }}" alt="Kiara supervisora" class="galeria-img">
+            <p>Modo supervisora estricta</p>
+        </div>
+
+        <div class="foto-card">
+            <img src="{{ url_for('static', filename='img/kiara4.jpeg') }}" alt="Kiara animada" class="galeria-img">
+            <p>Modo animado</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>Galería aprobada por Porky con sus patitas negras</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PorkyNet - Juegos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Juegos de Porky</h1>
+    <p>Registro oficial de actividades, caos controlado y entretenimiento felino</p>
+</header>
+
+<nav>
+    <a href="{{ url_for('index') }}">Inicio</a>
+    <a href="{{ url_for('info') }}">Info</a>
+    <a href="{{ url_for('galeria') }}">Galería</a>
+    <a href="{{ url_for('cuidados') }}">Cuidados</a>
+    <a href="{{ url_for('juegos') }}">Juegos</a>
+    <a href="{{ url_for('contacto') }}">Contacto</a>
+</nav>
+
+<main>
+    <h2>Actividades favoritas</h2>
+
+    <div class="grid-dos-columnas">
+        <div class="card">
+            <h3>Modo caja</h3>
+            <p>
+                Porky puede ignorar un juguete caro, pero una caja vacía recibe
+                inspección inmediata y aprobación prioritaria.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Modo parkour nocturno</h3>
+            <p>
+                Actividad de alto rendimiento realizada cuando el hogar intenta dormir.
+                No requiere autorización humana.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Modo persecución</h3>
+            <p>
+                Incluye correr detrás de objetos pequeños, sombras sospechosas,
+                bolsas, cordones o cualquier cosa que Porky declare interesante.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Modo supervisora</h3>
+            <p>
+                Consiste en observar fijamente lo que hace la humana, bloquear el paso
+                y revisar que todo esté bajo control gatuno.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Ranking de diversión</h3>
+        <ul>
+            <li>Primer lugar: bolsas y cajas sospechosas.</li>
+            <li>Segundo lugar: paseo por el pasillo.</li>
+            <li>Tercer lugar: persecución de objetos invisibles.</li>
+            <li>Mención especial: aparecer cuando alguien abre comida.</li>
+        </ul>
+    </div>
+
+    <div class="card interactiva">
+        <h3>Elegir juego del día</h3>
+        <p id="juego-dia">Presiona el botón para descubrir qué quiere jugar Porky hoy.</p>
+        <button class="boton-porky" onclick="elegirJuego()">Consultar juego</button>
+    </div>
+</main>
+
+<footer>
+    <p>Porky juega cuando Porky decide</p>
+</footer>
+
+<script>
+function elegirJuego() {
+    const juegos = [
+        "Juego elegido: inspección de cajas.",
+        "Juego elegido: persecución táctica por el pasillo.",
+        "Juego elegido: parkour nocturno sin aviso.",
+        "Juego elegido: mirar fijamente a la humana hasta obtener snacks.",
+        "Juego elegido: esconderse y aparecer como si nada.",
+        "Juego elegido: atacar una bolsa sospechosa."
+    ];
+
+    const elegido = juegos[Math.floor(Math.random() * juegos.length)];
+    document.getElementById("juego-dia").innerText = elegido;
+}
+</script>
+
+</body>
+</html>
